@@ -1,44 +1,14 @@
 {
-  "updatedAt": "2026-12-03T00:13:11.959Z",
+  "updatedAt": "2026-12-04T03:02:28.884Z",
   "events": [
     {
-      "title": "Julenissens verksted",
-      "description": "Julenissens verksted",
-      "startDate": "2026-12-02T17:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-02T17:00:00.000Z",
-      "collectedAt": "2026-12-03T00:12:28.928Z",
-      "category": "kino"
-    },
-    {
-      "title": "Naturtreff i regi av BirdLife og Brønnøy kameraklubb",
-      "description": "Naturtreff i regi av BirdLife og Brønnøy kameraklubb",
-      "startDate": "2026-12-02T18:00:00.000Z",
-      "location": "Brønnøy bibliotek",
-      "url": "https://bronnoybibliotek.no/arrangementer#/events/8a242be5-9686-4988-bfbd-3469cb565c19",
-      "id": "Brønnøy-bibliotek-2026-12-02T18:00:00.000Z",
-      "collectedAt": "2026-11-29T10:06:30.735Z",
-      "category": "kunst-og-kultur"
-    },
-    {
-      "title": "Ebenezer",
-      "description": "Ebenezer",
-      "startDate": "2026-12-02T19:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-02T19:00:00.000Z",
-      "collectedAt": "2026-12-03T00:12:28.928Z",
-      "category": "kino"
-    },
-    {
       "title": "Hexe: det magiske riket",
-      "description": "Hexe: det magiske riket",
+      "description": "Hexe: det magiske riket 03.12.26 kl. 18:00",
       "startDate": "2026-12-03T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-03T17:00:00.000Z",
-      "collectedAt": "2026-12-03T00:12:28.928Z",
+      "collectedAt": "2026-12-04T03:01:36.169Z",
       "category": "kino"
     },
     {
@@ -68,7 +38,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=e1bef0cb-0bda-454c-924c-0ce20f18b3cb&OccurenceId=e1bef0cb-0bda-454c-924c-0ce20f18b3cb",
       "id": "Brønnøy-kirke-2026-12-04T18:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.695Z",
       "category": "musikk"
     },
     {
@@ -88,7 +58,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=ab3cfa20-b73c-4a28-a886-8471375d7c21&OccurenceId=ab3cfa20-b73c-4a28-a886-8471375d7c21",
       "id": "Brønnøy-kirke-2026-12-05T16:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.695Z",
       "category": "musikk"
     },
     {
@@ -108,7 +78,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f375adcd-ccc0-40d9-b8db-2ae034c0e74c&OccurenceId=f375adcd-ccc0-40d9-b8db-2ae034c0e74c",
       "id": "Brønnøy-kirke-2026-12-06T17:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.695Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -128,7 +98,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3cacbb92-f884-43f0-886a-5b8aa3c09af5&OccurenceId=3cacbb92-f884-43f0-886a-5b8aa3c09af5",
       "id": "Brønnøy-kirke-2026-12-09T10:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.695Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -168,7 +138,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=93454ebe-c52e-460a-87e1-53ba4aa429e8&OccurenceId=93454ebe-c52e-460a-87e1-53ba4aa429e8",
       "id": "Brønnøy-kirke-2026-12-13T10:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.695Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -178,7 +148,7 @@
       "location": "Velfjord kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d&OccurenceId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d",
       "id": "Brønnøy-kirke-2026-12-13T15:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.696Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -188,7 +158,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=a8ef41f4-0eeb-4060-8c77-457f717cbfee&OccurenceId=a8ef41f4-0eeb-4060-8c77-457f717cbfee",
       "id": "Brønnøy-kirke-2026-12-13T17:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.696Z",
       "category": "musikk"
     },
     {
@@ -208,7 +178,7 @@
       "location": "Kefas",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3a55c2fb-67d6-41c1-baf3-283de15ec89b&OccurenceId=3a55c2fb-67d6-41c1-baf3-283de15ec89b",
       "id": "Brønnøy-kirke-2026-12-16T10:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.696Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -223,12 +193,12 @@
     },
     {
       "title": "Avengers: Doomsday",
-      "description": "Avengers: Doomsday",
+      "description": "Avengers: Doomsday 17.12.26 kl. 18:00",
       "startDate": "2026-12-17T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T17:00:00.000Z",
-      "collectedAt": "2026-12-03T00:12:28.928Z",
+      "collectedAt": "2026-12-04T03:01:36.169Z",
       "category": "kino"
     },
     {
@@ -243,22 +213,22 @@
     },
     {
       "title": "Dune: Part Three",
-      "description": "Dune: Part Three",
+      "description": "Dune: Part Three 17.12.26 kl. 21:00",
       "startDate": "2026-12-17T20:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T20:00:00.000Z",
-      "collectedAt": "2026-12-03T00:12:28.928Z",
+      "collectedAt": "2026-12-04T03:01:36.169Z",
       "category": "kino"
     },
     {
       "title": "Avengers: Doomsday",
-      "description": "Avengers: Doomsday",
+      "description": "Avengers: Doomsday 18.12.26 kl. 20:00",
       "startDate": "2026-12-18T19:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-18T19:00:00.000Z",
-      "collectedAt": "2026-12-03T00:12:28.928Z",
+      "collectedAt": "2026-12-04T03:01:36.169Z",
       "category": "kino"
     },
     {
@@ -268,7 +238,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40&OccurenceId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40",
       "id": "Brønnøy-kirke-2026-12-24T13:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.696Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -278,7 +248,7 @@
       "location": "Velfjord kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
       "id": "Brønnøy-kirke-2026-12-24T15:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.957Z",
+      "collectedAt": "2026-12-04T03:02:18.696Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -288,7 +258,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6fb15982-7dca-4a3f-aba8-613258aee770&OccurenceId=6fb15982-7dca-4a3f-aba8-613258aee770",
       "id": "Brønnøy-kirke-2026-12-25T10:00:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.958Z",
+      "collectedAt": "2026-12-04T03:02:18.696Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -298,7 +268,7 @@
       "location": "Sykehjemmets kapell",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-03T00:13:11.958Z",
+      "collectedAt": "2026-12-04T03:02:18.696Z",
       "category": "tro-og-livssyn"
     },
     {
