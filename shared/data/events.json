@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-04T03:02:28.884Z",
+  "updatedAt": "2026-12-05T10:28:36.777Z",
   "events": [
-    {
-      "title": "Hexe: det magiske riket",
-      "description": "Hexe: det magiske riket 03.12.26 kl. 18:00",
-      "startDate": "2026-12-03T17:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-03T17:00:00.000Z",
-      "collectedAt": "2026-12-04T03:01:36.169Z",
-      "category": "kino"
-    },
-    {
-      "id": "2581114842404722",
-      "title": "Julekonsert med BUGGE WESSELTOFT - og Gunnar Pedersen som gjest!",
-      "description": "Det finnes knapt en bedre måte å senke skuldrene før jul på enn med Bugge Wesseltofts tidløse julemusikk.\n\nI snart 30 år har It’s Snowing On My Piano vært en moderne norsk juleklassiker. Albumet ble først utgitt i 1997 og har solgt over 160 000 eksemplarer. De vakre, neddempede tolkningene av kjente julesanger har blitt selve lydsporet til en roligere og mer ettertenksom førjulstid for mange.\n\nNå kommer Bugge Wesseltoft til Brønnøysund med sin eksklusive julekonsert – og denne gangen får han med seg en helt spesiell gjesteartist: Gunnar Pedersen.\n\nWesseltofts julekonserter handler ikke om glitter, mas og julestress. Tvert imot. Musikken ble til ut fra et ønske om ro og fred – og om å ta en pause fra forventningen om at julen alltid skal være travel, lykkelig og perfekt.\n\nSom Wesseltoft selv sier:\n«Det å være glad i hverandre og ha tid til hverandre er det viktigste vi kan drive med i julen.»\n\nMed sitt karakteristiske pianospill inviterer Wesseltoft publikum inn i et musikalsk rom preget av stillhet, varme og nærhet. Her får kjente julesanger nye farger, med plass til både ettertanke og detaljer for den våkne lytteren.\n\nGunnar Pedersen er en av Helgelands og norsk musikklivs markante gitarister. Han har vært fast gitarist i Åge Aleksandersens Sambandet siden 1981 og har gjennom en lang karriere medvirket på innspillinger og turneer med en rekke kjente norske artister.\n\nPedersen flyttet til Brønnøysund i 1977 og ble raskt en del av det lokale musikklivet, blant annet som medlem av Torghatten Band. Han har også spilt og gjort innspillinger med blant andre Halvdan Sivertsen, 3 Busserulls, Hans Rotmo, Hilde Heltberg og Björn Afzelius.\n\nNår disse to musikerne møtes på Samfunnshuset, ligger det til rette for en helt spesiell konsertopplevelse.\n\n✨ En kveld for å puste ut.\n✨ En kveld for vakker musikk.\n✨ En kveld for å finne juleroen.\n\nVelkommen til Bugge Wesseltoft – It’s Snowing On My Piano, med Gunnar Pedersen som gjesteartist.\n",
-      "category": "musikk",
-      "startDate": "2026-12-03T19:00:00.000Z",
-      "location": "Brønnøysund samfunnshus",
-      "url": "https://www.facebook.com/events/2581114842404722/",
-      "collectedAt": "2026-11-10T09:34:29.328Z"
-    },
-    {
-      "id": "1140168441812076",
-      "title": "Humorquiz med Jompa",
-      "description": "For påmelding og billetter, Ring Cash Bar. Tlf +47 973 22 307",
-      "category": "quiz",
-      "startDate": "2026-12-04T18:00:00.000Z",
-      "location": "Cash bar",
-      "url": "https://www.facebook.com/events/1140168441812076/",
-      "collectedAt": "2026-11-10T09:34:33.433Z"
-    },
-    {
-      "title": "Konsert - Kor i Øyan",
-      "description": "Konsert - Brønnøy kirke",
-      "startDate": "2026-12-04T18:00:00.000Z",
-      "location": "Brønnøy kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=e1bef0cb-0bda-454c-924c-0ce20f18b3cb&OccurenceId=e1bef0cb-0bda-454c-924c-0ce20f18b3cb",
-      "id": "Brønnøy-kirke-2026-12-04T18:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.695Z",
-      "category": "musikk"
-    },
     {
       "id": "2920660318327284",
       "title": "Putti Plutti Pott og Julenissens skjegg ",
@@ -58,7 +18,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=ab3cfa20-b73c-4a28-a886-8471375d7c21&OccurenceId=ab3cfa20-b73c-4a28-a886-8471375d7c21",
       "id": "Brønnøy-kirke-2026-12-05T16:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.695Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "musikk"
     },
     {
@@ -78,7 +38,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f375adcd-ccc0-40d9-b8db-2ae034c0e74c&OccurenceId=f375adcd-ccc0-40d9-b8db-2ae034c0e74c",
       "id": "Brønnøy-kirke-2026-12-06T17:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.695Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -92,14 +52,44 @@
       "category": "barn-og-ungdom"
     },
     {
+      "title": "Hexe: det magiske riket",
+      "description": "Hexe: det magiske riket",
+      "startDate": "2026-12-08T17:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-08T17:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
+      "title": "Wild Horse Nine",
+      "description": "Wild Horse Nine",
+      "startDate": "2026-12-08T19:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-08T19:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
       "title": "Trille-Tralle-Treff (babysang)",
       "description": "Barn og unge - Brønnøy kirke",
       "startDate": "2026-12-09T10:00:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3cacbb92-f884-43f0-886a-5b8aa3c09af5&OccurenceId=3cacbb92-f884-43f0-886a-5b8aa3c09af5",
       "id": "Brønnøy-kirke-2026-12-09T10:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.695Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Asterix: Kongeriket Nubia",
+      "description": "Asterix: Kongeriket Nubia",
+      "startDate": "2026-12-09T17:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-09T17:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
     },
     {
       "id": "2268287840675045",
@@ -138,7 +128,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=93454ebe-c52e-460a-87e1-53ba4aa429e8&OccurenceId=93454ebe-c52e-460a-87e1-53ba4aa429e8",
       "id": "Brønnøy-kirke-2026-12-13T10:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.695Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -148,7 +138,7 @@
       "location": "Velfjord kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d&OccurenceId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d",
       "id": "Brønnøy-kirke-2026-12-13T15:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.696Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -158,7 +148,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=a8ef41f4-0eeb-4060-8c77-457f717cbfee&OccurenceId=a8ef41f4-0eeb-4060-8c77-457f717cbfee",
       "id": "Brønnøy-kirke-2026-12-13T17:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.696Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "musikk"
     },
     {
@@ -178,7 +168,7 @@
       "location": "Kefas",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3a55c2fb-67d6-41c1-baf3-283de15ec89b&OccurenceId=3a55c2fb-67d6-41c1-baf3-283de15ec89b",
       "id": "Brønnøy-kirke-2026-12-16T10:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.696Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -193,12 +183,12 @@
     },
     {
       "title": "Avengers: Doomsday",
-      "description": "Avengers: Doomsday 17.12.26 kl. 18:00",
+      "description": "Avengers: Doomsday",
       "startDate": "2026-12-17T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T17:00:00.000Z",
-      "collectedAt": "2026-12-04T03:01:36.169Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
       "category": "kino"
     },
     {
@@ -213,22 +203,82 @@
     },
     {
       "title": "Dune: Part Three",
-      "description": "Dune: Part Three 17.12.26 kl. 21:00",
+      "description": "Dune: Part Three",
       "startDate": "2026-12-17T20:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T20:00:00.000Z",
-      "collectedAt": "2026-12-04T03:01:36.169Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
       "category": "kino"
     },
     {
       "title": "Avengers: Doomsday",
-      "description": "Avengers: Doomsday 18.12.26 kl. 20:00",
+      "description": "Avengers: Doomsday",
       "startDate": "2026-12-18T19:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-18T19:00:00.000Z",
-      "collectedAt": "2026-12-04T03:01:36.169Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
+      "title": "Julenissens verksted",
+      "description": "Julenissens verksted",
+      "startDate": "2026-12-21T10:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-21T10:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
+      "title": "Asterix: Kongeriket Nubia",
+      "description": "Asterix: Kongeriket Nubia",
+      "startDate": "2026-12-21T11:30:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-21T11:30:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
+      "title": "Dune: Part Three",
+      "description": "Dune: Part Three",
+      "startDate": "2026-12-21T17:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-21T17:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "description": "Avengers: Doomsday",
+      "startDate": "2026-12-21T20:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-21T20:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
+      "title": "Dune: Part Three",
+      "description": "Dune: Part Three",
+      "startDate": "2026-12-22T16:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-22T16:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "category": "kino"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "description": "Avengers: Doomsday",
+      "startDate": "2026-12-22T19:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-22T19:00:00.000Z",
+      "collectedAt": "2026-12-05T10:27:51.883Z",
       "category": "kino"
     },
     {
@@ -238,17 +288,17 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40&OccurenceId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40",
       "id": "Brønnøy-kirke-2026-12-24T13:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.696Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Gudstjeneste",
-      "description": "Gudstjeneste - Velfjord kirke",
+      "description": "Gudstjeneste - Brønnøy kirke",
       "startDate": "2026-12-24T15:00:00.000Z",
-      "location": "Velfjord kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=43a072e7-674c-46e9-bad9-0e462600300f&OccurenceId=43a072e7-674c-46e9-bad9-0e462600300f",
       "id": "Brønnøy-kirke-2026-12-24T15:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.696Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -258,7 +308,17 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6fb15982-7dca-4a3f-aba8-613258aee770&OccurenceId=6fb15982-7dca-4a3f-aba8-613258aee770",
       "id": "Brønnøy-kirke-2026-12-25T10:00:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.696Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Gudstjeneste",
+      "description": "Gudstjeneste - Velfjord kirke",
+      "startDate": "2026-12-25T15:00:00.000Z",
+      "location": "Velfjord kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
+      "id": "Brønnøy-kirke-2026-12-25T15:00:00.000Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -268,7 +328,7 @@
       "location": "Sykehjemmets kapell",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-04T03:02:18.696Z",
+      "collectedAt": "2026-12-05T10:28:36.376Z",
       "category": "tro-og-livssyn"
     },
     {
