@@ -1,35 +1,15 @@
 {
-  "updatedAt": "2026-12-05T10:28:36.777Z",
+  "updatedAt": "2026-12-06T10:10:27.209Z",
   "events": [
-    {
-      "id": "2920660318327284",
-      "title": "Putti Plutti Pott og Julenissens skjegg ",
-      "description": "Putti Plutti Pott har i år igjen rappa Julenissens trylleskjegg. Vil skjegget og Putti Plutti Pott komme til rette? Kom på forestilling å se da vel!\nDørene åpner kl.13.00 for de som ønsker å nyte noe godt i kafeen før forestillingen begynner eller ønsker å kjøpe billetter direkte.\nBillettpriser\nBarn: 175,-\nVoksen: 250,-\nFamilie (2+2): 700,-\nHusk at du også kan kjøpe billetter via hoopla.no",
-      "category": "barn-og-ungdom",
-      "startDate": "2026-12-05T13:00:00.000Z",
-      "location": "Samfunnshuset Brønnøysund",
-      "url": "https://www.facebook.com/events/2920660318327284/",
-      "collectedAt": "2026-11-10T09:34:28.215Z"
-    },
-    {
-      "title": "Kor i Øyan konsert",
-      "description": "Konsert - Brønnøy kirke",
-      "startDate": "2026-12-05T16:00:00.000Z",
-      "location": "Brønnøy kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=ab3cfa20-b73c-4a28-a886-8471375d7c21&OccurenceId=ab3cfa20-b73c-4a28-a886-8471375d7c21",
-      "id": "Brønnøy-kirke-2026-12-05T16:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
-      "category": "musikk"
-    },
     {
       "id": "1106724755591969",
       "title": "Putti Plutti Pott og Julenissens skjegg ",
       "description": "Putti Plutti Pott har i år igjen rappa Julenissens trylleskjegg. Vil skjegget og Putti Plutti Pott komme til rette? Kom på forestilling å se da vel!\nDørene åpner kl.15.00 for de som ønsker å nyte noe godt i kafeen før forestillingen begynner eller ønsker å kjøpe billetter direkte.\nBillettpriser\nBarn: 175,-\nVoksen: 250,-\nFamilie (2+2): 700,-\nHusk at du også kan kjøpe billetter via hoopla.no",
-      "category": "barn-og-ungdom",
       "startDate": "2026-12-06T15:00:00.000Z",
       "location": "Samfunnshuset Brønnøysund",
       "url": "https://www.facebook.com/events/1106724755591969/",
-      "collectedAt": "2026-11-10T09:34:32.929Z"
+      "collectedAt": "2026-12-06T10:10:26.805Z",
+      "category": "barn-og-ungdom"
     },
     {
       "title": "Lysmesse i Brønnøy kirke",
@@ -38,7 +18,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f375adcd-ccc0-40d9-b8db-2ae034c0e74c&OccurenceId=f375adcd-ccc0-40d9-b8db-2ae034c0e74c",
       "id": "Brønnøy-kirke-2026-12-06T17:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -58,7 +38,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-08T17:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -68,7 +48,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-08T19:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -78,7 +58,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3cacbb92-f884-43f0-886a-5b8aa3c09af5&OccurenceId=3cacbb92-f884-43f0-886a-5b8aa3c09af5",
       "id": "Brønnøy-kirke-2026-12-09T10:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -88,38 +68,78 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-09T17:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
+    },
+    {
+      "id": "1131768746251084",
+      "title": "AllmenQuiz på Kred",
+      "description": "Quiz på Kred er inne i sitt 18 år. Det startet som en ren musikk-quiz, men nå kjører vi allmenquiz med spørsmål om litt av hvert.\nQuizmaster er den samme, bare eldre, og enda mer kritisk, satirisk, nerdete og sta enn før.\n\nDet blir 16 kvelder i denne vinter-/vårserien. Vi kårer et vinnerlag hver runde, samt trekker premier blant deltakerne. Det blir også kåret en sammenlagtvinner ved serieslutt. Dette laget vinner et gavekort for en større pengesum som kan brukes på Kred.\n\nDet går veldig fint å være med sporadisk også på denne quizen, vi har ingen krav til oppmøtefrekvens.... Alt er slik det har vært i mange år, trygt og godt.\n\nVelkommen til både nye og gamle deltakere!\nDeltakeravgift: 50,- pr. deltaker pr. runde.\n\nNB! Merk datoene som er satt i perioden, og følg med ukentlig, det kan komme uforutsette endringer.\n\nDisse kveldene er det planlagt å avholde AllmenQuiz-serie:\n27. august, 3. september, 11. september, 17. september, 24. september, 1. oktober, 8. oktober, 15. oktober, 22. oktober, 29. oktober, 5. november, 12. november, 19. november, 26. november, 3. desember og 10. desember",
+      "startDate": "2026-12-10T19:00:00.000Z",
+      "location": "Kred",
+      "url": "https://www.facebook.com/events/1131768746251084/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "quiz"
+    },
+    {
+      "id": "1558522910668572",
+      "title": "AFTERWORK, Birria Tacos!!!!",
+      "description": "Bli med oss hver fredag året rundt på \"afterwork\".\nSVANG er plassen å være for deg som liker å kickstarte helgen med god stemning, street food og smaker fra hele verden. Herlig musikk og vennlige priser på både mat og drikke. Kom å feir helgen på SVANG. Ta med en venn eller ti og start helgen med stil.\nFra kl.15-18, ingen bordbestilling og vi serverer til det er tomt. Førte man til mølla prinsippet.\nDette er konseptet som er gøyalt, fargerikt og så vennlig for pengeboken som vi klarer å strekke oss. Vi ser frem til å møte dere på SVANG, hver fredag!!!",
+      "startDate": "2026-12-11T14:00:00.000Z",
+      "location": "Svang",
+      "url": "https://www.facebook.com/events/1558522910668572/",
+      "collectedAt": "2026-12-06T10:10:26.805Z",
+      "category": "mat-og-drikke"
+    },
+    {
+      "id": "1511505160855309",
+      "title": "Kreds Musikkbingo - Førjulsversjon",
+      "description": "Høsten har vært travel, og vi har hatt mange arrangement og derfor pauset musikkbingo litt. Men nå kjører vi på igjen. Så hva passer bedre enn å ta turen innom i adventen, og være med på Kred's førjulsmusikk-Bingo! Temaene er ikke bestemt enda, men det skulle forundre om det ikke blir noe julemusikk. Det blir gøy uansett.\n\nVår bingovert tar dere med til musikkens historie. Vi spiller musikk, du finner ut sangen og ser om den er på bingobrettet. Vanskeligere er det ikke! Alle tidligere deltakere synes dette er kjempegøy.\n\nVi spiller to runder med bingo. Det koster kr. 50,- for bingobrett, og du betaler bare en gang for hele kvelden.\nVi har 18-årsgrense. ",
+      "startDate": "2026-12-11T19:00:00.000Z",
+      "location": "Kred",
+      "url": "https://www.facebook.com/events/1511505160855309/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "quiz"
     },
     {
       "id": "2268287840675045",
       "title": "Julebyen 2026 - Familiekonsert",
       "description": "Bandet Julebyen er tilbake med nye julekonserter. Dette har vært en fantastisk f ørjulsgave hvert eneste år siden 2015. Opplev ekte julemagi i regi av lokale musikere fra Brønnøysund.\n\nJulebyen har tidligere utgitt sine versjoner av «Nordnorsk julesalme» og «Fairytale of New York» på strømmekanaler. I fjor høst kom også Ole-Bjørn Nygård Berg sin sang «Make\nMe Whole Again» og Steff en Franco Hollups «Candle Light» på strømmekanaler. Før jul vil også en ny sang lanseres av bandet.\n\nI år, som i fjor, vil denne familiekonserten ha en barnevennlig ramme, tilpasset tålmodighet og konsentrasjon for de små. Familiekonserten er derfor litt kortere enn kveldskonserten. Av den grunn er det ulike billettpriser på de ulike konsertene.\n\nJulebyen består av: Steffen Franco Hollup – Vegard Benjaminsen – Susanne Larsen – Katarina Helen Strand – Ole Bjørn Nygård Berg – Sindre Lefstad Kvam – Are Bendiksen – Thomas Iversen – Geir Allan Reitan.\nGjest: Brønnøy kirkes pikekor\n\nDørene åpner : ca. 45 min før konsertstart\nVarighet : ca. 90 min\nServering : Kiosk  \nAldersgrense : ingen \nLedsager : Gratis uten billett  \nBevegelseshemmede : Ja \nParkeringsmuligheter : Ja\n\nBilletter i salg fra fredag 11. september, kl. 10.00",
-      "category": "musikk",
       "startDate": "2026-12-12T13:00:00.000Z",
       "location": "Brønnøysund Samfunnshus",
       "url": "https://www.facebook.com/events/2268287840675045/",
-      "collectedAt": "2026-11-10T09:34:29.862Z"
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "musikk"
+    },
+    {
+      "id": "4439087659684667",
+      "title": "Toner mot jul - Brønnøysund mannskor ",
+      "description": "🎄 TONER MOT JUL – JULEKONSERT 🎄\n\nVelkommen til en stemningsfull førjulskonsert med Brønnøysund mannskor og Trælnes mannskor!\n\nVi inviterer til en hyggelig ettermiddag fylt med vakker korsang, kjente og kjære julesanger og ekte julestemning.\n\n📅 Lørdag 12. desember\n\n📍 Forsamlingslokalet\n\n🕒 Dørene åpnes kl. 15.00\n\n🎶 Konsertstart kl. 16.00\n\n🎟️ Inngang: kr 200,-\n\n☕ KAFÉSALG\n\nDet blir kafésalg, så her er det mulighet for å kjøpe seg noe godt og nyte en hyggelig stund sammen før konserten.\n\nTa med familie, venner og kjente, og bli med oss på en koselig førjulsopplevelse!\n\nKonserten arrangeres med støtte fra Nordnorsk Pensjonistskole.\n\n🎄 Hjertelig velkommen til Toner mot jul! 🎶\n\nDel gjerne arrangementet og hjelp oss med å spre julestemningen!",
+      "startDate": "2026-12-12T14:00:00.000Z",
+      "location": "Forsamlingslokalet Brønnøysund",
+      "url": "https://www.facebook.com/events/4439087659684667/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "musikk"
     },
     {
       "id": "1606410390921610",
       "title": "Julebyen 2026 - Kveldsforestilling",
       "description": "Bandet Julebyen er tilbake med ny julekonsert. Dette har vært en fantastisk førjulsgave hvert eneste år siden 2015. Opplev ekte julemagi i regi av lokale musikere fra Brønnøysund.\n\nJulebyen har tidligere utgitt sine versjoner av «Nordnorsk julesalme» og «Fairytale of New York» på strømmekanaler. I fjor høst kom også Ole-Bjørn Nygård Berg sin sang «Make\nMe Whole Again» og Steff en Franco Hollups «Candle Light» på strømmekanaler. Før jul vil også en ny sang lanseres av bandet.\n\nI år, som i fjor, vil kveldskonserten være en lengre konsert i to økter. Vi får gjenhør med mange kjente og kjære julesanger fra tidligere år, men også noen som ikke er spilt før. Det\nblir altså ikke helt \"same procedure as every year».\n\nJulebyen består av: Steffen Franco Hollup – Vegard Benjaminsen – Susanne Larsen – Katarina Helen Strand – Ole Bjørn Nygård Berg – Sindre Lefstad Kvam – Are Bendiksen – Thomas Iversen – Geir Allan Reitan.\nGjest: Brønnøy kirkes pikekor  \n\nDørene åpner : 17:00  \nVarighet : ca. 120 min, inkludert pause.  \nServering : Kiosk Øl / Vin Alle rettigheter   \nAldersgrense : 15  \nLedsager : Gratis uten billett  \nBevegelseshemmede : Ja \nParkeringsmuligheter : Ja\n\nBilletter i salg fra fredag 11. september, kl. 10.00",
-      "category": "musikk",
       "startDate": "2026-12-12T17:00:00.000Z",
       "location": "Brønnøysund Samfunnshus",
       "url": "https://www.facebook.com/events/1606410390921610/",
-      "collectedAt": "2026-11-10T09:34:30.628Z"
+      "collectedAt": "2026-12-06T10:10:26.805Z",
+      "category": "musikk"
     },
     {
       "id": "2269617557153650",
       "title": "Texas",
       "description": "Texas er et band med rutinerte musikere som spiller melodiøse perler og festglad musikk innen en salig blanding av rock, pop, blues og country.\nBandet ble stiftet sommeren 1989 og har hatt ulik besetning gjennom årene. \n\nDagens besetning oppstod med å spille i teltet på Rootsfestivalen 2022 under settingen «Kjetil med venner».\nStemning og høy trivselsfaktor blant både publikum og band er det viktigste når Texas spiller.\n\nGruppa består av:\nBjørn Arve Øksnes …… vokal\nSverre Rande …………… bass\nKjetil Rørmark …………. gitar\nArne Flatmo …………… gitar og orgel\nStian Tjosaas………….. trommer\n\nCC: 180,-\nAldersgrene: 20år",
-      "category": "musikk",
       "startDate": "2026-12-12T21:00:00.000Z",
       "location": "Kred",
       "url": "https://www.facebook.com/events/2269617557153650/",
-      "collectedAt": "2026-11-10T09:34:34.064Z"
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "musikk"
     },
     {
       "title": "Gudstjeneste",
@@ -128,8 +148,18 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=93454ebe-c52e-460a-87e1-53ba4aa429e8&OccurenceId=93454ebe-c52e-460a-87e1-53ba4aa429e8",
       "id": "Brønnøy-kirke-2026-12-13T10:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
+    },
+    {
+      "id": "1089113354187621",
+      "title": "Julemagi på Havnesenteret 🎄",
+      "description": "Nissen har meldt sin ankomst! 🎅🎄\n\nVi har fått melding fra Nordpolen om at selveste Drømmenissen og en magisk julealv har ryddet plass i den ellers hektiske førjulskalenderen sin. 🎅\n\nNeste stopp er Havnesenteret! \n\nSøndag 13. desember blir det et ellevilt alveshow med finurlige julenøtter, morsomme utfordringer og tryllekunster som selv nissen har problemer med å forklare. 🪄\n\nDrømmenissen har på sin side tatt en velfortjent pause fra julegaveproduksjonen for å møte alle juleglade barn i Brønnøysund. Han tar imot ønskelister, stiller gjerne opp på bilder og har selvfølgelig pakket med seg et godt lager av nisseklemmer.\n\n📅 Søndag 13. desember kl. 14–17\n\nFinn frem ønskelisten, ta med familien og kom i julestemning sammen med oss.\n\nDet er tross alt ikke hver søndag vi får storfint besøk fra Nordpolen! ❤️",
+      "startDate": "2026-12-13T13:00:00.000Z",
+      "location": "Havnesenteret",
+      "url": "https://www.facebook.com/events/1089113354187621/",
+      "collectedAt": "2026-12-06T10:10:26.805Z",
+      "category": "barn-og-ungdom"
     },
     {
       "title": "Gudstjeneste",
@@ -138,7 +168,7 @@
       "location": "Velfjord kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d&OccurenceId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d",
       "id": "Brønnøy-kirke-2026-12-13T15:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -148,7 +178,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=a8ef41f4-0eeb-4060-8c77-457f717cbfee&OccurenceId=a8ef41f4-0eeb-4060-8c77-457f717cbfee",
       "id": "Brønnøy-kirke-2026-12-13T17:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "musikk"
     },
     {
@@ -168,7 +198,7 @@
       "location": "Kefas",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3a55c2fb-67d6-41c1-baf3-283de15ec89b&OccurenceId=3a55c2fb-67d6-41c1-baf3-283de15ec89b",
       "id": "Brønnøy-kirke-2026-12-16T10:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -182,13 +212,23 @@
       "category": "kino"
     },
     {
+      "id": "2102247703811091",
+      "title": "Felles juleavslutning: middag og dansekveld ",
+      "description": "Velkommen til felles juleavslutning🎄\n\n📍Thon Hotell Brønnøysund \n🗓️Torsdag 17. desember fra kl. 17:00\n\nVi starter med middag i restauranten klokken 17:00. Det blir servert juletallerken.\nNB! Deltakelse på middag krever påmelding✅\nhttps://forms.gle/anCGDKx7JdKe11iU8\n\nEtter vi har spist går vi opp og danser i to saler; én med variert swingmusikk, og én med WCS. Vi spiller musikk fram til 21:00🎶\nPris for kun dansekveld: 50,-\n\nHåper mange kommer, både på middag og dansekveld! Vi gleder oss til en sosial kveld sammen med alle❤️\n\nHilsen styringsgruppa i Kom og Dans Brønnøysund \n\n",
+      "startDate": "2026-12-17T16:00:00.000Z",
+      "location": "Thon Hotel Brønnøysund",
+      "url": "https://www.facebook.com/events/2102247703811091/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "kunst-og-kultur"
+    },
+    {
       "title": "Avengers: Doomsday",
       "description": "Avengers: Doomsday",
       "startDate": "2026-12-17T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T17:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -208,8 +248,18 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T20:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
+    },
+    {
+      "id": "1489579042569991",
+      "title": "AFTERWORK, steam buns!!!!",
+      "description": "Bli med oss hver fredag året rundt på \"afterwork\".\nSVANG er plassen å være for deg som liker å kickstarte helgen med god stemning, street food og smaker fra hele verden. Herlig musikk og vennlige priser på både mat og drikke. Kom å feir helgen på SVANG. Ta med en venn eller ti og start helgen med stil.\nFra kl.15-18, ingen bordbestilling og vi serverer til det er tomt. Førte man til mølla prinsippet.\nDette er konseptet som er gøyalt, fargerikt og så vennlig for pengeboken som vi klarer å strekke oss. Vi ser frem til å møte dere på SVANG, hver fredag!!!",
+      "startDate": "2026-12-18T14:00:00.000Z",
+      "location": "Svang",
+      "url": "https://www.facebook.com/events/1489579042569991/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "mat-og-drikke"
     },
     {
       "title": "Avengers: Doomsday",
@@ -218,8 +268,28 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-18T19:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
+    },
+    {
+      "id": "1787838453127329",
+      "title": "Julejam på Kred ",
+      "description": "Kred inviterer i år også til julejam.\n\nVi håper at alle lokale musikere, alle musikere på juleferie og andre musikere som har lyst til å være med, kommer for å gjøre årets julejam til tidenes beste.\n\nHusband i år er Rune Brennvik, Tor Even Brennvik, Torstein Nedrelid, Ole-Bjørn Nygård Berg og Vidar Tilrem som holder det hele i gang!\n\nVi starter ca. kl. 22.00\n\n20årsgrense\ncc. 150 kr (for å dekke husband og utstyr).",
+      "startDate": "2026-12-18T21:00:00.000Z",
+      "location": "Kred",
+      "url": "https://www.facebook.com/events/1787838453127329/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "musikk"
+    },
+    {
+      "id": "1698899421820484",
+      "title": "Podium - \"Heimkåmmarfest\"",
+      "description": "Velkommen til \"Heimkåmmarfest 2026\" på Kred.\n\nPodium stiller med en blanding av eget materiale og kjente coverlåter. Bandet gir alltid jernet og sørger for en heftig kveld, der god stemning er garantert. \n\nPodium gir alt for publikum, og ser fram til å besøke Kred med ekte rock 'n' roll og energi. \n\ncc. 200,-\n20-års aldersgrense",
+      "startDate": "2026-12-19T21:00:00.000Z",
+      "location": "Kred",
+      "url": "https://www.facebook.com/events/1698899421820484/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "musikk"
     },
     {
       "title": "Julenissens verksted",
@@ -228,7 +298,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T10:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -238,7 +308,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T11:30:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -248,7 +318,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T17:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -258,7 +328,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T20:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -268,7 +338,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-22T16:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -278,7 +348,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-22T19:00:00.000Z",
-      "collectedAt": "2026-12-05T10:27:51.883Z",
+      "collectedAt": "2026-12-06T10:09:44.172Z",
       "category": "kino"
     },
     {
@@ -288,17 +358,17 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40&OccurenceId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40",
       "id": "Brønnøy-kirke-2026-12-24T13:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Gudstjeneste",
-      "description": "Gudstjeneste - Brønnøy kirke",
+      "description": "Gudstjeneste - Velfjord kirke",
       "startDate": "2026-12-24T15:00:00.000Z",
-      "location": "Brønnøy kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=43a072e7-674c-46e9-bad9-0e462600300f&OccurenceId=43a072e7-674c-46e9-bad9-0e462600300f",
+      "location": "Velfjord kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
       "id": "Brønnøy-kirke-2026-12-24T15:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -308,7 +378,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6fb15982-7dca-4a3f-aba8-613258aee770&OccurenceId=6fb15982-7dca-4a3f-aba8-613258aee770",
       "id": "Brønnøy-kirke-2026-12-25T10:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -322,24 +392,34 @@
       "category": "tro-og-livssyn"
     },
     {
+      "id": "1507164614624065",
+      "title": "2. juledagsparty med S7",
+      "description": "Kred drar til på 2. juledag denne julen og serverer vårt partyorkester nr. 1, S7.\n\nNormalt spiller disse som S4, en akustisk pop-kvartett fra Brønnøysund. Med sine akustiske instrumenter og deres harmoniske vokaler har de fylt mange musikkglade hjerter med glede og begeistring opp gjennom årene. Stemning er hoved-stikkordet når S4 spiller konserter.\n\nI romjula fyller S4 opp bandbussen og kommer med forsterket mannskap til Kred for å holde party! Fullt band blir nemlig S7, som vil gi dere en helt unik opplevelse av kjente poplåter fra tidlig 80-tall og fram til i dag. Et herlig samspilt band, noe som gjenspeiles på scenen i form av enorm spilleglede, mye humor og ikke minst flott sang.\n\nS7 består av:\n- Steffen Franco Hollup\n- Vegard Benjaminsen\n- Thomas Iversen\n- Susanne Larsen\n- Ole Bjørn Nygård Berg\n- Einar Bastesen\n- Torstein Nedrelid\n- Geir Allan Reitan\n- Katarina Helen Strand\n\ncc: 250,-\n20-årsgrense",
+      "startDate": "2026-12-26T21:00:00.000Z",
+      "location": "Kred",
+      "url": "https://www.facebook.com/events/1507164614624065/",
+      "collectedAt": "2026-12-06T10:10:26.806Z",
+      "category": "musikk"
+    },
+    {
       "title": "Gudstjeneste",
       "description": "Gudstjeneste - Sykehjemmets kapell",
       "startDate": "2026-12-29T10:30:00.000Z",
       "location": "Sykehjemmets kapell",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
+      "collectedAt": "2026-12-06T10:10:26.404Z",
       "category": "tro-og-livssyn"
     },
     {
       "id": "1452828786732314",
       "title": "En Førbainna Nordlending - Per Kjerstad",
       "description": "Det verbale fyrverkeriet fra Tjeldsund i Troms har i de siste årene tatt hele Norge med storm. Per er kjent fra utallige filmer og tv-serier. Han er med i tv-suksessen “Lykkeland” og har et langt og dønn solid sceneliv bak seg. Han står også bak den populære podcasten “Psykodrama” sammen med skuespiller-makker Ole Christoffer Ertvaag. Alt denne mannen tar i ender i stående applaus, og vi kaster velvillig superlativene etter Per Kjerstad – fordi han fortjener dem! \n\nOg her er hans første one-man-show! I “En førbainna nordlending” vil du som publikum få oppleve en av landets ypperste sceneformidlere i en slagkraftig og morsom, særdeles ærlig og innimellom i overkant alvorlig time i en deilig hybrid mellom standup og storytelling. Per Kjerstad skal slå i hjel en time og ønsker at du skal slå den i hjel sammen med ham.\n\nGod fornøyelse, kjære publikum!\n\nLes Per Kjerstads egne ord og regissørens ord, bror Morten Kjerstad, under her:\n\n«Et heftig temperament er ikke bare en liten forbannelse, det er også en stor drivkraft.» Jeg elsker folk like mye som jeg ikke kan fordra dem. Jeg aksepterer ikke døden. Heller ikke vinteren. Jeg har egentlig mest lyst til å drikke vin og røyke på dagtid. Hver dag. Hvorfor er det så vanskelig for kona, ungene og hunden min å forstå?\n\n- Per Kjerstad\n\nMin bror klatra alltid høyest i trærne. Antakelig forsto jeg instinktivt at en stjerne og konkurrent var født, da jeg høflig ba min mor om å putte den tre dager gamle babyen tilbake der han kom fra. Per er det eneste mennesket fra Tjeldøya i Vestfjorden som ble født samme året som Elvis døde, og han var eneste elev i sin klasse gjennom hele barneskolen. Kreativiteten ble, forståelig nok, overstimulert fra tidlig alder – og når han ble lei av å danse eller bygge trehytte, kunne han bare smelle en knyttneve i skulderen min også ble det action og gøy og gråt.\n\nDa jeg som storebror karret til meg alle former for oppmerksomhet etter at våre foreldre ble skilt, påtok Per seg ansvaret å være klovnen i familien, han kunne ikke fordra ufred eller urettferdighet, og han kunne strekke seg langt for å skape god stemning. At bygdedyret kunne opplyse oss om evig fortapelse på grunn av valget foreldrene våre tok, gjorde nok sitt til at Per allerede som 5-åring begynte å undre seg over at mennesker oppfører seg sånn eller sånn i en gitt situasjon.\n\nOg etter hvert begynte han å stille seg spørsmålet: Hvorfor? Et spørsmål han fortsatt plager seg selv, og andre, med. Jakten på det sanne og ikke minst morsomme i alt som foregår rundt oss, er noe som har fulgt Per gjennom hele livet, og gjort han til en mester i å analysere folk, stemninger og situasjoner.\n\nSlik ble en skuespiller født; ut fra behovet for å få svar, og å bli hørt. Og det må jo ha vært en ikke ubetydelig tilfredsstillelse å vite at de samme som messet om moral og fortapelse, nå var dømt til å se han på tv. Daglig.\n\nPer kan være lys og mild som midnattssola, mørk og farlig som et polart lavtrykk. Han klatrer fortsatt i trær, men står nå også med egne røtter, godt plantet i saftig jord. Søken etter det sanne og rettferdige har skapt en Humanistisk Hissigpropp; og han skal dere få møte i kveld!\n\n- Morten Kjerstad",
-      "category": "kunst-og-kultur",
       "startDate": "2027-01-22T18:00:00.000Z",
       "location": "Kred",
       "url": "https://www.facebook.com/events/1452828786732314/",
-      "collectedAt": "2026-11-10T09:34:31.996Z"
+      "collectedAt": "2026-12-06T10:10:26.805Z",
+      "category": "kunst-og-kultur"
     }
   ]
 }
