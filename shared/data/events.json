@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-09T14:36:33.189Z",
+  "updatedAt": "2026-12-10T16:42:32.345Z",
   "events": [
-    {
-      "title": "Trille-Tralle-Treff (babysang)",
-      "description": "Barn og unge - Brønnøy kirke",
-      "startDate": "2026-12-09T10:00:00.000Z",
-      "location": "Brønnøy kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3cacbb92-f884-43f0-886a-5b8aa3c09af5&OccurenceId=3cacbb92-f884-43f0-886a-5b8aa3c09af5",
-      "id": "Brønnøy-kirke-2026-12-09T10:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
-      "category": "tro-og-livssyn"
-    },
-    {
-      "title": "Asterix: Kongeriket Nubia",
-      "description": "Asterix: Kongeriket Nubia",
-      "startDate": "2026-12-09T17:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-09T17:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
-      "category": "kino"
-    },
     {
       "title": "Julenissens verksted",
       "description": "Julenissens verksted",
@@ -28,7 +8,17 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-10T17:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
+      "category": "kino"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "description": "The Hunger Games: Sunrise on the Reaping",
+      "startDate": "2026-12-10T18:30:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-10T18:30:00.000Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -52,6 +42,16 @@
       "category": "mat-og-drikke"
     },
     {
+      "title": "Wildwood",
+      "description": "*Wildwood",
+      "startDate": "2026-12-11T17:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-11T17:00:00.000Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
+      "category": "kino"
+    },
+    {
       "id": "1511505160855309",
       "title": "Kreds Musikkbingo - Førjulsversjon",
       "description": "Høsten har vært travel, og vi har hatt mange arrangement og derfor pauset musikkbingo litt. Men nå kjører vi på igjen. Så hva passer bedre enn å ta turen innom i adventen, og være med på Kred's førjulsmusikk-Bingo! Temaene er ikke bestemt enda, men det skulle forundre om det ikke blir noe julemusikk. Det blir gøy uansett.\n\nVår bingovert tar dere med til musikkens historie. Vi spiller musikk, du finner ut sangen og ser om den er på bingobrettet. Vanskeligere er det ikke! Alle tidligere deltakere synes dette er kjempegøy.\n\nVi spiller to runder med bingo. Det koster kr. 50,- for bingobrett, og du betaler bare en gang for hele kvelden.\nVi har 18-årsgrense. ",
@@ -60,6 +60,16 @@
       "url": "https://www.facebook.com/events/1511505160855309/",
       "collectedAt": "2026-12-06T10:10:26.806Z",
       "category": "quiz"
+    },
+    {
+      "title": "Wild Horse Nine",
+      "description": "Wild Horse Nine",
+      "startDate": "2026-12-11T19:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-11T19:00:00.000Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
+      "category": "kino"
     },
     {
       "id": "2268287840675045",
@@ -108,7 +118,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=93454ebe-c52e-460a-87e1-53ba4aa429e8&OccurenceId=93454ebe-c52e-460a-87e1-53ba4aa429e8",
       "id": "Brønnøy-kirke-2026-12-13T10:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -125,10 +135,10 @@
       "title": "Gudstjeneste",
       "description": "Gudstjeneste - Velfjord kirke",
       "startDate": "2026-12-13T15:00:00.000Z",
-      "location": "Velfjord kirke",
+      "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d&OccurenceId=8e1d888c-c1e0-479e-a47f-7f0f6fd1be1d",
       "id": "Brønnøy-kirke-2026-12-13T15:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -138,7 +148,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=a8ef41f4-0eeb-4060-8c77-457f717cbfee&OccurenceId=a8ef41f4-0eeb-4060-8c77-457f717cbfee",
       "id": "Brønnøy-kirke-2026-12-13T17:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "musikk"
     },
     {
@@ -158,7 +168,7 @@
       "location": "Kefas",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3a55c2fb-67d6-41c1-baf3-283de15ec89b&OccurenceId=3a55c2fb-67d6-41c1-baf3-283de15ec89b",
       "id": "Brønnøy-kirke-2026-12-16T10:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -188,7 +198,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T17:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -208,7 +218,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T20:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -228,7 +238,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-18T19:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -258,7 +268,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T10:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -268,7 +278,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T11:30:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -278,7 +288,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T17:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -288,7 +298,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T20:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -298,7 +308,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-22T16:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -308,7 +318,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-22T19:00:00.000Z",
-      "collectedAt": "2026-12-09T14:35:51.232Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
       "category": "kino"
     },
     {
@@ -318,17 +328,17 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40&OccurenceId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40",
       "id": "Brønnøy-kirke-2026-12-24T13:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Gudstjeneste",
       "description": "Gudstjeneste - Velfjord kirke",
       "startDate": "2026-12-24T15:00:00.000Z",
-      "location": "Velfjord kirke",
+      "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
       "id": "Brønnøy-kirke-2026-12-24T15:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -338,8 +348,28 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6fb15982-7dca-4a3f-aba8-613258aee770&OccurenceId=6fb15982-7dca-4a3f-aba8-613258aee770",
       "id": "Brønnøy-kirke-2026-12-25T10:00:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Bukke Bruse drar til Syden",
+      "description": "Bukke Bruse drar til Syden",
+      "startDate": "2026-12-25T12:30:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-25T12:30:00.000Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
+      "category": "kino"
+    },
+    {
+      "title": "Angry Birds 3",
+      "description": "Angry Birds 3",
+      "startDate": "2026-12-25T14:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-25T14:00:00.000Z",
+      "collectedAt": "2026-12-10T16:41:09.534Z",
+      "category": "kino"
     },
     {
       "title": "Gudstjeneste",
@@ -365,10 +395,10 @@
       "title": "Gudstjeneste",
       "description": "Gudstjeneste - Sykehjemmets kapell",
       "startDate": "2026-12-29T10:30:00.000Z",
-      "location": "Sykehjemmets kapell",
+      "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-09T14:36:33.188Z",
+      "collectedAt": "2026-12-10T16:41:51.385Z",
       "category": "tro-og-livssyn"
     },
     {
