@@ -1,24 +1,14 @@
 {
-  "updatedAt": "2026-12-15T21:29:14.758Z",
+  "updatedAt": "2026-12-16T13:22:34.999Z",
   "events": [
     {
-      "title": "Barseltreff på biblioteket",
-      "description": "Barseltreff på biblioteket",
-      "startDate": "2026-12-15T10:00:00.000Z",
-      "location": "Brønnøy bibliotek",
-      "url": "https://bronnoybibliotek.no/arrangementer#/events/dacfeb49-3581-448f-8ef7-f84e7a3f1d46",
-      "id": "Brønnøy-bibliotek-2026-12-15T10:00:00.000Z",
-      "collectedAt": "2026-11-29T10:06:30.735Z",
-      "category": "barn-og-ungdom"
-    },
-    {
       "title": "Trille-Tralle-Treff (babysang)",
-      "description": "Barn og unge - Kefas",
+      "description": "Trille-Tralle-Treff (babysang)",
       "startDate": "2026-12-16T10:00:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3a55c2fb-67d6-41c1-baf3-283de15ec89b&OccurenceId=3a55c2fb-67d6-41c1-baf3-283de15ec89b",
       "id": "Brønnøy-kirke-2026-12-16T10:00:00.000Z",
-      "collectedAt": "2026-12-15T21:29:14.758Z",
+      "collectedAt": "2026-12-16T13:21:53.734Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -48,7 +38,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T17:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.601Z",
       "category": "kino"
     },
     {
@@ -68,7 +58,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-17T20:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.601Z",
       "category": "kino"
     },
     {
@@ -88,7 +78,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-18T19:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.601Z",
       "category": "kino"
     },
     {
@@ -100,6 +90,16 @@
       "url": "https://www.facebook.com/events/1787838453127329/",
       "collectedAt": "2026-12-06T10:10:26.806Z",
       "category": "musikk"
+    },
+    {
+      "title": "Julefilm på biblioteket: Jul i Mummidalen (2017)",
+      "description": "Julefilm på biblioteket: Jul i Mummidalen (2017). Dato Lør. 19. des. Tidspunkt 12:00 – 13:30 Plassering Brønnøy bibliotek Brønnøysund",
+      "startDate": "2026-12-19T11:00:00.000Z",
+      "location": "Brønnøy bibliotek",
+      "url": "https://bronnoybibliotek.no/arrangementer#/events/3825b262-d7ea-4647-961b-d44c4bb89ad3",
+      "id": "Brønnøy-bibliotek-2026-12-19T11:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:45.937Z",
+      "category": "kino"
     },
     {
       "id": "1698899421820484",
@@ -118,7 +118,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T10:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
       "category": "kino"
     },
     {
@@ -132,13 +132,23 @@
       "category": "kino"
     },
     {
+      "title": "Hexe: det magiske riket",
+      "description": "Hexe: det magiske riket 21.12.26 kl. 15:00",
+      "startDate": "2026-12-21T14:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-21T14:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
+      "category": "kino"
+    },
+    {
       "title": "Dune: Part Three",
       "description": "Dune: Part Three 21.12.26 kl. 18:00",
       "startDate": "2026-12-21T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T17:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
       "category": "kino"
     },
     {
@@ -148,7 +158,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-21T20:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
       "category": "kino"
     },
     {
@@ -158,7 +168,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-22T16:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
       "category": "kino"
     },
     {
@@ -168,7 +178,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-22T19:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
       "category": "kino"
     },
     {
@@ -178,7 +188,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40&OccurenceId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40",
       "id": "Brønnøy-kirke-2026-12-24T13:00:00.000Z",
-      "collectedAt": "2026-12-15T21:29:14.758Z",
+      "collectedAt": "2026-12-16T13:21:53.734Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -188,17 +198,17 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
       "id": "Brønnøy-kirke-2026-12-24T15:00:00.000Z",
-      "collectedAt": "2026-12-15T21:29:14.758Z",
+      "collectedAt": "2026-12-16T13:21:53.734Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Høytidsgudstjeneste",
-      "description": "Gudstjeneste - Brønnøy kirke",
+      "description": "Høytidsgudstjeneste - Brønnøy kirke",
       "startDate": "2026-12-25T10:00:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6fb15982-7dca-4a3f-aba8-613258aee770&OccurenceId=6fb15982-7dca-4a3f-aba8-613258aee770",
       "id": "Brønnøy-kirke-2026-12-25T10:00:00.000Z",
-      "collectedAt": "2026-12-15T21:29:14.758Z",
+      "collectedAt": "2026-12-16T13:21:53.734Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -208,7 +218,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-25T12:30:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
       "category": "kino"
     },
     {
@@ -218,7 +228,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-25T14:00:00.000Z",
-      "collectedAt": "2026-12-15T21:28:35.485Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
       "category": "kino"
     },
     {
@@ -242,14 +252,74 @@
       "category": "musikk"
     },
     {
+      "title": "Bukke Bruse drar til Syden",
+      "description": "Bukke Bruse drar til Syden 28.12.26 kl. 18:00",
+      "startDate": "2026-12-28T17:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-28T17:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
+      "category": "kino"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "description": "Avengers: Doomsday 28.12.26 kl. 20:00",
+      "startDate": "2026-12-28T19:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-28T19:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
+      "category": "kino"
+    },
+    {
       "title": "Gudstjeneste",
       "description": "Gudstjeneste - Sykehjemmets kapell",
       "startDate": "2026-12-29T10:30:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-15T21:29:14.758Z",
+      "collectedAt": "2026-12-16T13:21:53.734Z",
       "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Asterix: Kongeriket Nubia",
+      "description": "Asterix: Kongeriket Nubia 29.12.26 kl. 18:00",
+      "startDate": "2026-12-29T17:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-29T17:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
+      "category": "kino"
+    },
+    {
+      "title": "Wild Horse Nine",
+      "description": "Wild Horse Nine 29.12.26 kl. 20:00",
+      "startDate": "2026-12-29T19:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-29T19:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
+      "category": "kino"
+    },
+    {
+      "title": "Angry Birds 3",
+      "description": "Angry Birds 3 30.12.26 kl. 18:00",
+      "startDate": "2026-12-30T17:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-30T17:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
+      "category": "kino"
+    },
+    {
+      "title": "Dune: Part Three",
+      "description": "Dune: Part Three 30.12.26 kl. 20:00",
+      "startDate": "2026-12-30T19:00:00.000Z",
+      "location": "Brønnøy kino",
+      "url": "https://www.bronnoy.kommune.no/kino/",
+      "id": "Brønnøy-kino-2026-12-30T19:00:00.000Z",
+      "collectedAt": "2026-12-16T13:21:39.602Z",
+      "category": "kino"
     },
     {
       "id": "1452828786732314",
