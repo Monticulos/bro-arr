@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-23T08:37:09.115Z",
+  "updatedAt": "2026-12-24T08:37:30.505Z",
   "events": [
     {
-      "title": "Gudstjeneste Trælnes kapell",
+      "title": "Gudstjeneste",
       "description": "Gudstjeneste Trælnes kapell kl. 13.00",
       "startDate": "2026-12-24T12:00:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=40e551bb-4997-45b9-8c4c-a745331d00b9&OccurenceId=40e551bb-4997-45b9-8c4c-a745331d00b9",
       "id": "Brønnøy-kirke-2026-12-24T12:00:00.000Z",
-      "collectedAt": "2026-12-23T08:37:08.781Z",
+      "collectedAt": "2026-12-24T08:37:09.860Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Gudstjeneste",
-      "description": "Gudstjeneste kl.14.00",
+      "description": "Gudstjeneste - Brønnøy kirke kl.14.00",
       "startDate": "2026-12-24T13:00:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40&OccurenceId=3ba02611-c0f1-4eea-a9e7-6aa85f766b40",
       "id": "Brønnøy-kirke-2026-12-24T13:00:00.000Z",
-      "collectedAt": "2026-12-23T08:37:08.781Z",
+      "collectedAt": "2026-12-24T08:37:09.860Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Gudstjeneste",
-      "description": "Gudstjeneste kl.16.00",
+      "description": "Gudstjeneste - Velfjord kirke kl.16.00",
       "startDate": "2026-12-24T15:00:00.000Z",
-      "location": "Velfjord kirke",
+      "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
       "id": "Brønnøy-kirke-2026-12-24T15:00:00.000Z",
-      "collectedAt": "2026-12-23T08:37:08.781Z",
+      "collectedAt": "2026-12-24T08:37:09.860Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Høytidsgudstjeneste",
-      "description": "Høytidsgudstjeneste kl.11.00",
+      "description": "Høytidsgudstjeneste - Brønnøy kirke kl.11.00",
       "startDate": "2026-12-25T10:00:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6fb15982-7dca-4a3f-aba8-613258aee770&OccurenceId=6fb15982-7dca-4a3f-aba8-613258aee770",
       "id": "Brønnøy-kirke-2026-12-25T10:00:00.000Z",
-      "collectedAt": "2026-12-23T08:37:08.781Z",
+      "collectedAt": "2026-12-24T08:37:09.860Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -48,7 +48,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-25T12:30:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
@@ -58,7 +58,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-25T14:00:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
@@ -88,7 +88,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-28T17:00:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
@@ -98,17 +98,17 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-28T19:00:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
       "title": "Gudstjeneste",
-      "description": "Gudstjeneste kl.11.30",
+      "description": "Gudstjeneste - Sykehjemmets kapell kl.11.30",
       "startDate": "2026-12-29T10:30:00.000Z",
-      "location": "Sykehjemmets kapell",
+      "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-23T08:37:08.781Z",
+      "collectedAt": "2026-12-24T08:37:09.860Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -118,7 +118,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T17:00:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
@@ -128,7 +128,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T19:00:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
@@ -138,7 +138,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T17:00:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
@@ -148,7 +148,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T19:00:00.000Z",
-      "collectedAt": "2026-12-23T08:36:30.594Z",
+      "collectedAt": "2026-12-24T08:36:31.674Z",
       "category": "kino"
     },
     {
