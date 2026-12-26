@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-25T08:51:13.923Z",
+  "updatedAt": "2026-12-26T08:29:24.962Z",
   "events": [
-    {
-      "title": "Høytidsgudstjeneste",
-      "description": "Høytidsgudstjeneste - Brønnøy kirke",
-      "startDate": "2026-12-25T10:00:00.000Z",
-      "location": "Brønnøy kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6fb15982-7dca-4a3f-aba8-613258aee770&OccurenceId=6fb15982-7dca-4a3f-aba8-613258aee770",
-      "id": "Brønnøy-kirke-2026-12-25T10:00:00.000Z",
-      "collectedAt": "2026-12-25T08:51:13.638Z",
-      "category": "tro-og-livssyn"
-    },
-    {
-      "title": "Bukke Bruse drar til Syden",
-      "description": "Bukke Bruse drar til Syden",
-      "startDate": "2026-12-25T12:30:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-25T12:30:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.102Z",
-      "category": "kino"
-    },
-    {
-      "title": "Angry Birds 3",
-      "description": "Angry Birds 3",
-      "startDate": "2026-12-25T14:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-25T14:00:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.102Z",
-      "category": "kino"
-    },
-    {
-      "title": "Gudstjeneste",
-      "description": "Gudstjeneste - Velfjord kirke",
-      "startDate": "2026-12-25T15:00:00.000Z",
-      "location": "Velfjord kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=6c30bfb8-250e-4956-ac3b-02d9132eca1f&OccurenceId=6c30bfb8-250e-4956-ac3b-02d9132eca1f",
-      "id": "Brønnøy-kirke-2026-12-25T15:00:00.000Z",
-      "collectedAt": "2026-12-05T10:28:36.376Z",
-      "category": "tro-og-livssyn"
-    },
     {
       "id": "1507164614624065",
       "title": "2. juledagsparty med S7",
@@ -53,22 +13,22 @@
     },
     {
       "title": "Bukke Bruse drar til Syden",
-      "description": "Bukke Bruse drar til Syden",
+      "description": "Bukke Bruse drar til Syden vises 28.12.26 kl. 18:00.",
       "startDate": "2026-12-28T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-28T17:00:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.102Z",
+      "collectedAt": "2026-12-26T08:28:44.335Z",
       "category": "kino"
     },
     {
       "title": "Avengers: Doomsday",
-      "description": "Avengers: Doomsday",
+      "description": "Avengers: Doomsday vises 28.12.26 kl. 20:00.",
       "startDate": "2026-12-28T19:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-28T19:00:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.102Z",
+      "collectedAt": "2026-12-26T08:28:44.335Z",
       "category": "kino"
     },
     {
@@ -78,47 +38,47 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-25T08:51:13.638Z",
+      "collectedAt": "2026-12-26T08:29:24.560Z",
       "category": "tro-og-livssyn"
     },
     {
       "title": "Asterix: Kongeriket Nubia",
-      "description": "Asterix: Kongeriket Nubia",
+      "description": "Asterix: Kongeriket Nubia vises 29.12.26 kl. 18:00.",
       "startDate": "2026-12-29T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T17:00:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.102Z",
+      "collectedAt": "2026-12-26T08:28:44.335Z",
       "category": "kino"
     },
     {
       "title": "Wild Horse Nine",
-      "description": "Wild Horse Nine",
+      "description": "Wild Horse Nine vises 29.12.26 kl. 20:00.",
       "startDate": "2026-12-29T19:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T19:00:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.102Z",
+      "collectedAt": "2026-12-26T08:28:44.335Z",
       "category": "kino"
     },
     {
       "title": "Angry Birds 3",
-      "description": "Angry Birds 3",
+      "description": "Angry Birds 3 vises 30.12.26 kl. 18:00.",
       "startDate": "2026-12-30T17:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T17:00:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.103Z",
+      "collectedAt": "2026-12-26T08:28:44.336Z",
       "category": "kino"
     },
     {
       "title": "Dune: Part Three",
-      "description": "Dune: Part Three",
+      "description": "Dune: Part Three vises 30.12.26 kl. 20:00.",
       "startDate": "2026-12-30T19:00:00.000Z",
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T19:00:00.000Z",
-      "collectedAt": "2026-12-25T08:50:38.103Z",
+      "collectedAt": "2026-12-26T08:28:44.336Z",
       "category": "kino"
     },
     {
