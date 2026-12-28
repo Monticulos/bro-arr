@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-27T08:34:30.938Z",
+  "updatedAt": "2026-12-28T09:37:30.847Z",
   "events": [
-    {
-      "id": "1507164614624065",
-      "title": "2. juledagsparty med S7",
-      "description": "Kred drar til på 2. juledag denne julen og serverer vårt partyorkester nr. 1, S7.\n\nNormalt spiller disse som S4, en akustisk pop-kvartett fra Brønnøysund. Med sine akustiske instrumenter og deres harmoniske vokaler har de fylt mange musikkglade hjerter med glede og begeistring opp gjennom årene. Stemning er hoved-stikkordet når S4 spiller konserter.\n\nI romjula fyller S4 opp bandbussen og kommer med forsterket mannskap til Kred for å holde party! Fullt band blir nemlig S7, som vil gi dere en helt unik opplevelse av kjente poplåter fra tidlig 80-tall og fram til i dag. Et herlig samspilt band, noe som gjenspeiles på scenen i form av enorm spilleglede, mye humor og ikke minst flott sang.\n\nS7 består av:\n- Steffen Franco Hollup\n- Vegard Benjaminsen\n- Thomas Iversen\n- Susanne Larsen\n- Ole Bjørn Nygård Berg\n- Einar Bastesen\n- Torstein Nedrelid\n- Geir Allan Reitan\n- Katarina Helen Strand\n\ncc: 250,-\n20-årsgrense",
-      "startDate": "2026-12-26T21:00:00.000Z",
-      "location": "Kred",
-      "url": "https://www.facebook.com/events/1507164614624065/",
-      "collectedAt": "2026-12-06T10:10:26.806Z",
-      "category": "musikk"
-    },
     {
       "title": "Bukke Bruse drar til Syden",
       "description": "Bukke Bruse drar til Syden",
@@ -18,7 +8,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-28T17:00:00.000Z",
-      "collectedAt": "2026-12-27T08:34:17.434Z",
+      "collectedAt": "2026-12-28T09:36:24.219Z",
       "category": "kino"
     },
     {
@@ -28,7 +18,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-28T19:00:00.000Z",
-      "collectedAt": "2026-12-27T08:34:17.434Z",
+      "collectedAt": "2026-12-28T09:36:24.219Z",
       "category": "kino"
     },
     {
@@ -38,7 +28,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-27T08:34:30.520Z",
+      "collectedAt": "2026-12-28T09:36:59.776Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -48,7 +38,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T17:00:00.000Z",
-      "collectedAt": "2026-12-27T08:34:17.434Z",
+      "collectedAt": "2026-12-28T09:36:24.219Z",
       "category": "kino"
     },
     {
@@ -58,7 +48,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T19:00:00.000Z",
-      "collectedAt": "2026-12-27T08:34:17.434Z",
+      "collectedAt": "2026-12-28T09:36:24.219Z",
       "category": "kino"
     },
     {
@@ -68,7 +58,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T17:00:00.000Z",
-      "collectedAt": "2026-12-27T08:34:17.434Z",
+      "collectedAt": "2026-12-28T09:36:24.219Z",
       "category": "kino"
     },
     {
@@ -78,7 +68,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T19:00:00.000Z",
-      "collectedAt": "2026-12-27T08:34:17.434Z",
+      "collectedAt": "2026-12-28T09:36:24.219Z",
       "category": "kino"
     },
     {
