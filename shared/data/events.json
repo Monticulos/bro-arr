@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-28T09:37:30.847Z",
+  "updatedAt": "2026-12-29T09:21:24.392Z",
   "events": [
-    {
-      "title": "Bukke Bruse drar til Syden",
-      "description": "Bukke Bruse drar til Syden",
-      "startDate": "2026-12-28T17:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-28T17:00:00.000Z",
-      "collectedAt": "2026-12-28T09:36:24.219Z",
-      "category": "kino"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "description": "Avengers: Doomsday",
-      "startDate": "2026-12-28T19:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-28T19:00:00.000Z",
-      "collectedAt": "2026-12-28T09:36:24.219Z",
-      "category": "kino"
-    },
     {
       "title": "Gudstjeneste",
       "description": "Gudstjeneste - Sykehjemmets kapell",
@@ -28,7 +8,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
       "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-28T09:36:59.776Z",
+      "collectedAt": "2026-12-29T09:21:24.096Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -38,7 +18,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T17:00:00.000Z",
-      "collectedAt": "2026-12-28T09:36:24.219Z",
+      "collectedAt": "2026-12-29T09:20:46.488Z",
       "category": "kino"
     },
     {
@@ -48,7 +28,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-29T19:00:00.000Z",
-      "collectedAt": "2026-12-28T09:36:24.219Z",
+      "collectedAt": "2026-12-29T09:20:46.488Z",
       "category": "kino"
     },
     {
@@ -58,7 +38,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T17:00:00.000Z",
-      "collectedAt": "2026-12-28T09:36:24.219Z",
+      "collectedAt": "2026-12-29T09:20:46.488Z",
       "category": "kino"
     },
     {
@@ -68,7 +48,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T19:00:00.000Z",
-      "collectedAt": "2026-12-28T09:36:24.219Z",
+      "collectedAt": "2026-12-29T09:20:46.488Z",
       "category": "kino"
     },
     {
