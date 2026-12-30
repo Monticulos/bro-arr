@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-29T09:21:24.392Z",
+  "updatedAt": "2026-12-30T09:12:06.473Z",
   "events": [
-    {
-      "title": "Gudstjeneste",
-      "description": "Gudstjeneste - Sykehjemmets kapell",
-      "startDate": "2026-12-29T10:30:00.000Z",
-      "location": "Brønnøy kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2b6990-e631-4e23-a00c-ab45fd10da97&OccurenceId=bd2b6990-e631-4e23-a00c-ab45fd10da97",
-      "id": "Brønnøy-kirke-2026-12-29T10:30:00.000Z",
-      "collectedAt": "2026-12-29T09:21:24.096Z",
-      "category": "tro-og-livssyn"
-    },
-    {
-      "title": "Asterix: Kongeriket Nubia",
-      "description": "Asterix: Kongeriket Nubia",
-      "startDate": "2026-12-29T17:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-29T17:00:00.000Z",
-      "collectedAt": "2026-12-29T09:20:46.488Z",
-      "category": "kino"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "description": "Wild Horse Nine",
-      "startDate": "2026-12-29T19:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-29T19:00:00.000Z",
-      "collectedAt": "2026-12-29T09:20:46.488Z",
-      "category": "kino"
-    },
     {
       "title": "Angry Birds 3",
       "description": "Angry Birds 3",
@@ -38,7 +8,7 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T17:00:00.000Z",
-      "collectedAt": "2026-12-29T09:20:46.488Z",
+      "collectedAt": "2026-12-30T09:11:21.125Z",
       "category": "kino"
     },
     {
@@ -48,8 +18,118 @@
       "location": "Brønnøy kino",
       "url": "https://www.bronnoy.kommune.no/kino/",
       "id": "Brønnøy-kino-2026-12-30T19:00:00.000Z",
-      "collectedAt": "2026-12-29T09:20:46.488Z",
+      "collectedAt": "2026-12-30T09:11:21.125Z",
       "category": "kino"
+    },
+    {
+      "id": "1505565424830729",
+      "title": "Kred's Musikkbingo Julen 2026",
+      "description": "Ta turen innom og vær med på Kred's Musikk-Bingo!\nTemaene er ikke avgjort enda, men det blir selvfølgelig gøy og allsang som alltid.\n\nVi spiller musikk, du finner ut sangen og ser om den er på bingobrettet. Vanskeligere er det ikke! Alle tidligere deltakere synes dette er kjempegøy.\n\nVi spiller to runder med bingo. Det koster kr. 50,- for bingobrett, og du betaler bare en gang for hele kvelden.\n\nVi har 18-årsgrense.",
+      "startDate": "2026-12-30T19:00:00.000Z",
+      "location": "Kred",
+      "url": "https://www.facebook.com/events/1505565424830729/",
+      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "category": "quiz"
+    },
+    {
+      "title": "Gudstjeneste",
+      "description": "Gudstjeneste - Brønnøy kirke",
+      "startDate": "2027-01-01T16:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=d9782a20-f183-48a3-a939-a9076f65acee&OccurenceId=d9782a20-f183-48a3-a939-a9076f65acee",
+      "id": "Brønnøy-kirke-2027-01-01T16:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Hellige-tre-kongers-fest",
+      "description": "Kefas",
+      "startDate": "2027-01-06T17:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2d851a-e95d-432a-9d2e-88260ab32401&OccurenceId=bd2d851a-e95d-432a-9d2e-88260ab32401",
+      "id": "Brønnøy-kirke-2027-01-06T17:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
+    },
+    {
+      "id": "1675652397348288",
+      "title": "Vi feirer 3 % kjøpeutbytte! 🎉 ",
+      "description": "Vi har økt kjøpeutbyttet til 3%, og det må selvfølgelig feires! 🥳 Lørdag 9. januar inviterer vi til kaffe og kake i butikken fra kl. 12.00 til 15.00. Ta turen innom og feir sammen med oss ☕🍰 ",
+      "startDate": "2027-01-09T11:00:00.000Z",
+      "location": "Havnesenteret",
+      "url": "https://www.facebook.com/events/1675652397348288/",
+      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "category": "næringsliv"
+    },
+    {
+      "id": "1549199093689667",
+      "title": "Vi feirer 3 % kjøpeutbytte! 🎉 ",
+      "description": "Vi har økt kjøpeutbyttet til 3%, og det må selvfølgelig feires! 🥳 Lørdag 9. januar inviterer vi til kaffe og kake i butikken fra kl. 12.00 til 15.00. Ta turen innom og feir sammen med oss ☕🍰 ",
+      "startDate": "2027-01-09T11:00:00.000Z",
+      "location": "Farmenveien 41, 8904 Brønnøysund",
+      "url": "https://www.facebook.com/events/1549199093689667/",
+      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "category": "næringsliv"
+    },
+    {
+      "id": "2370376307074109",
+      "title": "Vi feirer 3 % kjøpeutbytte! 🎉 ",
+      "description": "Vi har økt kjøpeutbyttet til 3%, og det må selvfølgelig feires! 🥳 Lørdag 9. januar inviterer vi til kaffe og kake i butikken fra kl. 12.00 til 15.00. Ta turen innom og feir sammen med oss ☕🍰",
+      "startDate": "2027-01-09T11:00:00.000Z",
+      "location": "Sømnaveien 161, 8907 Brønnøysund",
+      "url": "https://www.facebook.com/events/2370376307074109/",
+      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "category": "næringsliv"
+    },
+    {
+      "title": "Gudstjeneste",
+      "description": "Gudstjeneste - Brønnøy kirke",
+      "startDate": "2027-01-10T10:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=28b1ef0c-fe30-4e40-8ca4-dc14ae5bb786&OccurenceId=28b1ef0c-fe30-4e40-8ca4-dc14ae5bb786",
+      "id": "Brønnøy-kirke-2027-01-10T10:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Trille-Tralle-Treff (babysang)",
+      "description": "Barn og unge - Kefas",
+      "startDate": "2027-01-13T10:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f75049ba-7d38-403c-af0f-da7cb5acbb0b&OccurenceId=070e9b08-b593-4ebc-b27e-4922007d785e",
+      "id": "Brønnøy-kirke-2027-01-13T10:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
+    },
+    {
+      "id": "1566209445332985",
+      "title": "Superlørdag hos Nordvik i Brønnøysund, 16. januar kl. 10–15",
+      "description": "Vi starter det nye året med Superlørdag! 🚗\n\nLørdag 16. januar holder vi åpent fra kl. 10 til 15 her hos oss på Russesletta 5. Har du tenkt på å bytte bil, er dette en fin anledning til å stikke innom og ta en prat.\n\nDenne dagen har vi gode tilbud på bruktbil. Vi tar oss god tid til å finne en bil som passer deg og hverdagen din. Vil du bytte inn bilen din, hjelper vi deg gjerne med det også.\n\nDette skjer:\n• Tilbud på bruktbil (mer info kommer)\n• Prøvekjøring\n• Hjelp med innbytte av bilen din\n\nVelkommen innom! ❤️\n\nTrykk «Interessert», så får du beskjed når vi legger ut tilbudene.",
+      "startDate": "2027-01-16T09:00:00.000Z",
+      "location": "Nordvik Toyota (Russesletta 5, Brønnøysund, Norway)",
+      "url": "https://www.facebook.com/events/1566209445332985/",
+      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "category": "næringsliv"
+    },
+    {
+      "title": "Gudstjeneste",
+      "description": "Gudstjeneste - Brønnøy kirke",
+      "startDate": "2027-01-17T10:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=dba22ca3-4735-4e2d-aa0b-ac66fd103cf5&OccurenceId=dba22ca3-4735-4e2d-aa0b-ac66fd103cf5",
+      "id": "Brønnøy-kirke-2027-01-17T10:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Trille-Tralle-Treff (babysang)",
+      "description": "Barn og unge - Kefas",
+      "startDate": "2027-01-20T10:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f75049ba-7d38-403c-af0f-da7cb5acbb0b&OccurenceId=87b58415-fca2-4564-96f7-35bd3479e28e",
+      "id": "Brønnøy-kirke-2027-01-20T10:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
     },
     {
       "id": "1452828786732314",
@@ -58,8 +138,28 @@
       "startDate": "2027-01-22T18:00:00.000Z",
       "location": "Kred",
       "url": "https://www.facebook.com/events/1452828786732314/",
-      "collectedAt": "2026-12-06T10:10:26.805Z",
+      "collectedAt": "2026-12-30T09:12:06.037Z",
       "category": "kunst-og-kultur"
+    },
+    {
+      "title": "Gudstjeneste",
+      "description": "Gudstjeneste - Brønnøy kirke",
+      "startDate": "2027-01-24T10:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=dcebdc9a-0088-4d60-9c90-781609d5c342&OccurenceId=dcebdc9a-0088-4d60-9c90-781609d5c342",
+      "id": "Brønnøy-kirke-2027-01-24T10:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
+    },
+    {
+      "title": "Trille-Tralle-Treff (babysang)",
+      "description": "Barn og unge - Kefas",
+      "startDate": "2027-01-27T10:00:00.000Z",
+      "location": "Brønnøy kirke",
+      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f75049ba-7d38-403c-af0f-da7cb5acbb0b&OccurenceId=47211dff-20eb-479f-8b9f-5b64dc9b9f54",
+      "id": "Brønnøy-kirke-2027-01-27T10:00:00.000Z",
+      "collectedAt": "2026-12-30T09:12:05.855Z",
+      "category": "tro-og-livssyn"
     }
   ]
 }
