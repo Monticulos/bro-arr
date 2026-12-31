@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-30T09:12:06.473Z",
+  "updatedAt": "2026-12-31T09:10:38.101Z",
   "events": [
-    {
-      "title": "Angry Birds 3",
-      "description": "Angry Birds 3",
-      "startDate": "2026-12-30T17:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-30T17:00:00.000Z",
-      "collectedAt": "2026-12-30T09:11:21.125Z",
-      "category": "kino"
-    },
-    {
-      "title": "Dune: Part Three",
-      "description": "Dune: Part Three",
-      "startDate": "2026-12-30T19:00:00.000Z",
-      "location": "Brønnøy kino",
-      "url": "https://www.bronnoy.kommune.no/kino/",
-      "id": "Brønnøy-kino-2026-12-30T19:00:00.000Z",
-      "collectedAt": "2026-12-30T09:11:21.125Z",
-      "category": "kino"
-    },
-    {
-      "id": "1505565424830729",
-      "title": "Kred's Musikkbingo Julen 2026",
-      "description": "Ta turen innom og vær med på Kred's Musikk-Bingo!\nTemaene er ikke avgjort enda, men det blir selvfølgelig gøy og allsang som alltid.\n\nVi spiller musikk, du finner ut sangen og ser om den er på bingobrettet. Vanskeligere er det ikke! Alle tidligere deltakere synes dette er kjempegøy.\n\nVi spiller to runder med bingo. Det koster kr. 50,- for bingobrett, og du betaler bare en gang for hele kvelden.\n\nVi har 18-årsgrense.",
-      "startDate": "2026-12-30T19:00:00.000Z",
-      "location": "Kred",
-      "url": "https://www.facebook.com/events/1505565424830729/",
-      "collectedAt": "2026-12-30T09:12:06.037Z",
-      "category": "quiz"
-    },
     {
       "title": "Gudstjeneste",
       "description": "Gudstjeneste - Brønnøy kirke",
