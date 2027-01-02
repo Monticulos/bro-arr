@@ -1,24 +1,14 @@
 {
-  "updatedAt": "2027-01-01T09:35:20.889Z",
+  "updatedAt": "2027-01-02T08:58:58.268Z",
   "events": [
     {
-      "title": "Gudstjeneste",
-      "description": "Gudstjeneste - Brønnøy kirke",
-      "startDate": "2027-01-01T16:00:00.000Z",
-      "location": "Brønnøy kirke",
-      "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=d9782a20-f183-48a3-a939-a9076f65acee&OccurenceId=d9782a20-f183-48a3-a939-a9076f65acee",
-      "id": "Brønnøy-kirke-2027-01-01T16:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
-      "category": "tro-og-livssyn"
-    },
-    {
       "title": "Hellige-tre-kongers-fest",
-      "description": "Kefas",
+      "description": "Hellige-tre-kongers-fest",
       "startDate": "2027-01-06T17:00:00.000Z",
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=bd2d851a-e95d-432a-9d2e-88260ab32401&OccurenceId=bd2d851a-e95d-432a-9d2e-88260ab32401",
       "id": "Brønnøy-kirke-2027-01-06T17:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
+      "collectedAt": "2027-01-02T08:58:57.715Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -28,7 +18,7 @@
       "startDate": "2027-01-09T11:00:00.000Z",
       "location": "Havnesenteret",
       "url": "https://www.facebook.com/events/1675652397348288/",
-      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "collectedAt": "2027-01-02T08:58:57.888Z",
       "category": "næringsliv"
     },
     {
@@ -38,7 +28,7 @@
       "startDate": "2027-01-09T11:00:00.000Z",
       "location": "Farmenveien 41, 8904 Brønnøysund",
       "url": "https://www.facebook.com/events/1549199093689667/",
-      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "collectedAt": "2027-01-02T08:58:57.888Z",
       "category": "næringsliv"
     },
     {
@@ -48,7 +38,7 @@
       "startDate": "2027-01-09T11:00:00.000Z",
       "location": "Sømnaveien 161, 8907 Brønnøysund",
       "url": "https://www.facebook.com/events/2370376307074109/",
-      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "collectedAt": "2027-01-02T08:58:57.888Z",
       "category": "næringsliv"
     },
     {
@@ -58,7 +48,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=28b1ef0c-fe30-4e40-8ca4-dc14ae5bb786&OccurenceId=28b1ef0c-fe30-4e40-8ca4-dc14ae5bb786",
       "id": "Brønnøy-kirke-2027-01-10T10:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
+      "collectedAt": "2027-01-02T08:58:57.715Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -68,7 +58,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f75049ba-7d38-403c-af0f-da7cb5acbb0b&OccurenceId=070e9b08-b593-4ebc-b27e-4922007d785e",
       "id": "Brønnøy-kirke-2027-01-13T10:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
+      "collectedAt": "2027-01-02T08:58:57.715Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -78,7 +68,7 @@
       "startDate": "2027-01-16T09:00:00.000Z",
       "location": "Nordvik Toyota (Russesletta 5, Brønnøysund, Norway)",
       "url": "https://www.facebook.com/events/1566209445332985/",
-      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "collectedAt": "2027-01-02T08:58:57.888Z",
       "category": "næringsliv"
     },
     {
@@ -88,7 +78,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=dba22ca3-4735-4e2d-aa0b-ac66fd103cf5&OccurenceId=dba22ca3-4735-4e2d-aa0b-ac66fd103cf5",
       "id": "Brønnøy-kirke-2027-01-17T10:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
+      "collectedAt": "2027-01-02T08:58:57.715Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -98,7 +88,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f75049ba-7d38-403c-af0f-da7cb5acbb0b&OccurenceId=87b58415-fca2-4564-96f7-35bd3479e28e",
       "id": "Brønnøy-kirke-2027-01-20T10:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
+      "collectedAt": "2027-01-02T08:58:57.715Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -108,7 +98,7 @@
       "startDate": "2027-01-22T18:00:00.000Z",
       "location": "Kred",
       "url": "https://www.facebook.com/events/1452828786732314/",
-      "collectedAt": "2026-12-30T09:12:06.037Z",
+      "collectedAt": "2027-01-02T08:58:57.888Z",
       "category": "kunst-og-kultur"
     },
     {
@@ -118,7 +108,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=dcebdc9a-0088-4d60-9c90-781609d5c342&OccurenceId=dcebdc9a-0088-4d60-9c90-781609d5c342",
       "id": "Brønnøy-kirke-2027-01-24T10:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
+      "collectedAt": "2027-01-02T08:58:57.715Z",
       "category": "tro-og-livssyn"
     },
     {
@@ -128,7 +118,7 @@
       "location": "Brønnøy kirke",
       "url": "https://www.bronnoy.kirken.no/Kalenderdetaljer?Publish=Polo&Att=Nei&EventId=f75049ba-7d38-403c-af0f-da7cb5acbb0b&OccurenceId=47211dff-20eb-479f-8b9f-5b64dc9b9f54",
       "id": "Brønnøy-kirke-2027-01-27T10:00:00.000Z",
-      "collectedAt": "2027-01-01T09:35:20.457Z",
+      "collectedAt": "2027-01-02T08:58:57.715Z",
       "category": "tro-og-livssyn"
     }
   ]
